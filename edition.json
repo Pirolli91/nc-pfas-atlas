@@ -1,0 +1,22 @@
+{
+  "key": "nc-pfas-atlas",
+  "title": "North Carolina PFAS Atlas",
+  "division": "Drinking water",
+  "region": "North Carolina",
+  "description": "Explore drinking-water monitoring by county, trace detections to individual systems, and find open public-comment windows.",
+  "notesIntro": "Public monitoring data and the rules used to attribute samples to counties.",
+  "footer": "Tosson Environmental Analytics",
+  "color": "#125b63",
+  "deep": "#123e44",
+  "pale": "#e6f2ee",
+  "highlight": "#b4e4bf",
+  "private": false,
+  "photo": {
+    "alt": "Water spilling over the old mill dam on the Haw River.",
+    "place": "Saxapahaw, NC",
+    "credit": "Indy beetle, “Dam in Saxapahaw” (CC0 1.0).",
+    "url": "https://commons.wikimedia.org/wiki/File:Dam_in_Saxapahaw.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+}
