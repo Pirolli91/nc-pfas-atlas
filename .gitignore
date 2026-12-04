@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+public/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+.cache/
+.work/
+.atlas-refresh.lock
+.pfas-refresh.lock
+*.tmp

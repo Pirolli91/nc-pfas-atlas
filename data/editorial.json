@@ -1,0 +1,72 @@
+{
+  "reviewed": "2026-12-04",
+  "sources": {
+    "epa": "https://www.epa.gov/dwucmr/occurrence-data-unregulated-contaminant-monitoring-rule",
+    "finder": "https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule-data-finder",
+    "sdwis": "https://echo.epa.gov/tools/data-downloads/sdwa-facility-search-download-summary",
+    "ncDirectory": "https://xapps.ncdenr.org/eh/pws/pwslist.do",
+    "stateWatch": "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water/drinking-water-watch",
+    "census": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+    "ncNews": "https://www.deq.nc.gov/news/press-release?field_agency_department_target_id=438",
+    "ncRules": "https://www.deq.nc.gov/about/divisions/water-resources/water-resources-commissions/environmental-management-commission/emc-proposed-rules",
+    "ncNotices": "https://www.deq.nc.gov/public-notices-hearings",
+    "originalIssue": "https://buttondown.com/carolinapfasweekly/archive/carolina-pfas-weekly-issue-3-70-nc-counties-screen/",
+    "correction": "https://tossonanalytics.com/insights/2026-11-30-issue-3-carolina-pfas-weekly",
+    "cherokee": "https://www.ebci.gov/department-of-operations/"
+  },
+  "dockets": [
+    {
+      "id": "EPA-HQ-OPPT-2020-0549",
+      "doc": "2026-23125",
+      "kind": "Federal information-collection notice",
+      "title": "PFAS reporting paperwork renewal",
+      "date": "2026-11-13",
+      "closes": "2026-12-14",
+      "summary": "EPA requested comments on renewing its TSCA section 8(a)(7) information collection. The notice covers reporting burden for affected manufacturers and importers, including firms in North Carolina.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-13/html/2026-23125.htm",
+      "record": "https://www.regulations.gov/docket/EPA-HQ-OPPT-2020-0549"
+    },
+    {
+      "id": "NC0089966",
+      "kind": "NC facility permit",
+      "title": "Sampson County Landfill discharge permit",
+      "date": "2026-11-21",
+      "closes": "2027-01-11",
+      "summary": "The proposed permit addresses treated groundwater and landfill leachate discharged to Bearskin Swamp in the Cape Fear basin. The notice gives the mailing and email instructions.",
+      "url": "https://www.deq.nc.gov/news/events/comment-period-openssampson-county-disposal-llc-npdes-wastewater-permit-no-nc0089966-sampson-county",
+      "record": "https://www.deq.nc.gov/news/press-releases/2026/11/23/deq-accepting-comments-draft-permit-limits-pfas-sampson-county-landfill"
+    },
+    {
+      "id": "EPA-HQ-OW-2025-1742",
+      "doc": "2026-10086",
+      "kind": "Federal proposed rule",
+      "title": "PFOA and PFOS compliance extension proposal",
+      "date": "2026-05-20",
+      "closes": "2026-07-20",
+      "summary": "The proposal would allow qualifying water systems to request two more years to meet the two limits. July 20 was the general public-comment deadline. The paperwork provisions had a separate June 22 deadline.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10086.htm",
+      "record": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule"
+    },
+    {
+      "id": "EPA-HQ-OW-2025-0654",
+      "doc": "2026-10085",
+      "kind": "Federal proposed rule",
+      "title": "Review of other regulated PFAS and the mixture index",
+      "date": "2026-05-20",
+      "closes": "2026-07-20",
+      "summary": "EPA proposed rescinding determinations and removing provisions for PFHxS, PFNA, HFPO-DA and a defined PFAS mixture. This record tracks the proposal's public-comment period.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-20/html/2026-10085.htm",
+      "record": "https://www.epa.gov/sdwa/proposed-pfas-rescission-rule"
+    },
+    {
+      "id": "15A NCAC 02B .0512 / 02H .0923",
+      "kind": "NC proposed rules",
+      "title": "PFOS, PFOA and GenX monitoring and minimization",
+      "date": "2026-03-16",
+      "closes": "2026-06-15",
+      "summary": "The NC Environmental Management Commission invited comment on proposed surface-water monitoring and minimization rules. The statewide hearings and this comment window have concluded.",
+      "url": "https://www.deq.nc.gov/about/divisions/water-resources/water-resources-commissions/environmental-management-commission/emc-proposed-rules",
+      "record": "https://www.deq.nc.gov/news/key-issues/emerging-compounds/water-quality-pfas-standards-north-carolina"
+    }
+  ]
+}

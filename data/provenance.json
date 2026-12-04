@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-12-04",
+  "sources": {
+    "ucmr.zip": {
+      "url": "https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data-by-state.zip",
+      "retrieved": "2026-12-04",
+      "lastModified": "Thu, 15 Oct 2026 15:56:04 GMT",
+      "bytes": 13530712,
+      "sha256": "007ee5f6a19dd8f1dac682ded23bcd3de72c8c5f49487dbf181334091bd35d96"
+    },
+    "sdwis.zip": {
+      "url": "https://echo.epa.gov/files/echodownloads/SDWA_system_search_download.zip",
+      "retrieved": "2026-12-04",
+      "lastModified": "Fri, 23 Oct 2026 13:49:31 GMT",
+      "bytes": 34972222,
+      "sha256": "cad153417ac7f22726bd4b5ebe1cb4aca6088b45910a0b343324fc82cf78ce21"
+    },
+    "counties.zip": {
+      "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_20m.zip",
+      "retrieved": "2026-12-04",
+      "lastModified": "Thu, 10 Apr 2025 16:25:55 GMT",
+      "bytes": 900230,
+      "sha256": "c9a54fd95422436b8822e0b070a45a9bc3de08eb13f943cdba66e7a9c2a135ff"
+    },
+    "nc-directory.html": {
+      "url": "https://xapps.ncdenr.org/eh/pws/pwslist.do?dispatch=filterDetails&searchCriteria%28pwsId%29=&searchCriteria%28pwsName%29=&searchCriteria%28countyName%29=",
+      "retrieved": "2026-12-04",
+      "lastModified": null,
+      "bytes": 1339402,
+      "sha256": "dca637709b6132aa673a6869efd6da0efb6b6697090bdb03f9467e52d5fc7322"
+    }
+  },
+  "analyticalMembers": [
+    {
+      "name": "UCMR5_All_MA_WY.txt",
+      "ncRows": 66309,
+      "supplementalRows": 0,
+      "memberDate": "2026-10-15"
+    },
+    {
+      "name": "UCMR5_All_Tribes_AK_LA.txt",
+      "ncRows": 0,
+      "supplementalRows": 116,
+      "memberDate": "2026-10-15"
+    }
+  ],
+  "sdwisMember": {
+    "name": "SDWA_SYSTEM_SEARCH.csv",
+    "memberDate": "2026-10-23"
+  },
+  "scope": "Main counts = UCMR5 State=NC; 29 PFAS; EP entry points. Supplemental = other UCMR primacy codes whose PWSID has NC state or NC county in SDWIS.",
+  "outputSha256": "a94197e8d8cd30dc17d321ec038c481e56a5bc0a52c96837e265cea7cea556ab"
+}
